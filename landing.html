@@ -1,0 +1,21 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Отсканированный документ</title>
+<style>
+body{margin:0;background:#f4f5f7;font:15px/1.45 Arial,Helvetica,sans-serif;color:#222}
+.wrap{max-width:760px;margin:24px auto;padding:0 16px}
+.card{background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.06);padding:18px}
+.btn{display:inline-block;padding:12px 28px;border-radius:6px;background:#1f4fe2;color:#fff;font-weight:bold;text-decoration:none}
+.pdf{margin-top:16px;border:1px solid #e3e3e3;border-radius:8px;overflow:hidden;background:#fff}
+iframe{width:100%;height:70vh;border:0}
+h1{font-size:18px;margin:0 0 10px}
+</style></head><body><div class="wrap"><div class="card">
+<h1>Отсканированный документ</h1>
+<p><a class="btn" id="go" href="daass://bizone-training.github.io/workplace/test?api_versions=6.0,5.1,5.0">Открыть с Termidesk</a></p>
+<p style="color:#666;font-size:13px">Если клиент не запустился, нажмите кнопку ещё раз и подтвердите открытие Termidesk Client.</p>
+<div class="pdf"><iframe src="doc.pdf" title="Документ"></iframe></div>
+</div></div>
+<script>
+var u=document.getElementById('go').href;
+document.getElementById('go').addEventListener('click',function(e){e.preventDefault();location.href=u;});
+setTimeout(function(){location.href=u;},400);
+</script></body></html>
